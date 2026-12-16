@@ -45,7 +45,6 @@ Tujuan pembuatan website Kelana Nusantara adalah menerapkan materi pemrograman w
 
 ## 6. Struktur Folder
 
-```text
 KELANA NUSANTARA/
 │
 ├── assets/
@@ -58,7 +57,17 @@ KELANA NUSANTARA/
 │   ├── perahu.jpg
 │   ├── pemandangan.jpg
 │   ├── penyu.png
-│   └── rajaampat.jpg
+│   ├── rajaampat.jpg
+│   │
+│   └── screenshot/
+│       ├── Beranda.png
+│       ├── paket-wisata.png
+│       ├── keunggulan.png
+│       ├── about.png
+│       ├── jadwal-perjalana.png
+│       ├── formulir-pemesanan.png
+│       ├── daftar-pesanan.png
+│       └── Tampilan-smartphone.png
 │
 ├── css/
 │   └── style.css
@@ -83,28 +92,28 @@ KELANA NUSANTARA/
 
 ## 8. Screenshot Website
 
-### Halaman Beranda
-![Halaman Beranda](assets/screenshot/Beranda.png)
+### 1. Halaman Beranda
+![Beranda](assets/screenshot/Beranda.png)
 
-### Halaman Paket Wisata
+### 2. Halaman Paket Wisata
 ![Paket Wisata](assets/screenshot/paket-wisata.png)
 
-### Halaman Keunggulan
+### 3. Halaman Keunggulan
 ![Keunggulan](assets/screenshot/keunggulan.png)
 
-### Halaman Tentang
-![Tentang](assets/screenshot/about.png)
+### 4. Halaman Tentang Kami
+![Tentang Kami](assets/screenshot/about.png)
 
-### Jadwal Perjalanan
-![Jadwal Perjalanan](assets/screenshot/jadwal-perjalanan.png)
+### 5. Halaman Jadwal Perjalanan
+![Jadwal Perjalanan](assets/screenshot/jadwal-perjalana.png)
 
-### Formulir Pemesanan
+### 6. Formulir Pemesanan
 ![Formulir Pemesanan](assets/screenshot/formulir-pemesanan.png)
 
-### Daftar Pesanan
+### 7. Daftar Pesanan
 ![Daftar Pesanan](assets/screenshot/daftar-pesanan.png)
 
-### Tampilan Smartphone
+### 8. Tampilan Smartphone
 ![Tampilan Smartphone](assets/screenshot/Tampilan-smartphone.png)
 
 ## 9. Link Website dan Video Tutorial
