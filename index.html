@@ -1,0 +1,618 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kelana Nusantara | Paket Wisata Indonesia</title>
+
+    <!-- GOOGLE FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- JQUERY -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+    <!-- =========================
+         1. NAVBAR
+    ========================== -->
+
+    <header class="header">
+
+       
+<nav class="navbar">
+
+    <a href="#beranda" class="logo">
+        Kelana <span>Nusantara </span>
+    </a>
+
+    <ul class="nav-menu">
+
+        <li><a href="#beranda"><span>⌂</span> Beranda</a></li>
+
+        <li><a href="#paket"><span>✈</span> Paket Wisata</a></li>
+
+        <li><a href="#keunggulan"><span>★</span> Keunggulan</a></li>
+
+        <li><a href="#tentang"><span>ⓘ</span> Tentang Kami</a></li>
+
+        <li><a href="#jadwal"><span>▦</span> Jadwal</a></li>
+
+        <li><a href="#pemesanan"><span>✎</span> Pemesanan</a></li>
+
+        <li><a href="#daftar-pesanan"><span>☷</span> Daftar Pesanan</a></li>
+
+    </ul>
+
+    <a href="#pemesanan" class="nav-button">
+        Pesan Sekarang
+    </a>
+    <div class="notification-wrapper">
+    <button type="button" id="notification-button" class="notification-button">
+        🔔
+        <span id="notification-badge">0</span>
+    </button>
+
+    <div id="notification-panel" class="notification-panel">
+        <h3>Notifikasi Pemesanan</h3>
+
+        <div class="notification-item">
+            <span>Wisata Dipesan</span>
+            <strong id="count-booked">0</strong>
+        </div>
+
+        <div class="notification-item">
+            <span>Wisata Dibatalkan</span>
+            <strong id="count-cancelled">0</strong>
+        </div>
+    </div>
+</div>
+
+</nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- =========================
+             2. HERO / BERANDA
+        ========================== -->
+
+        <section id="beranda" class="hero">
+
+            <div class="hero-content">
+
+                <p class="hero-label">
+                    EXPLORE THE BEAUTY OF INDONESIA 
+                
+                </p>
+
+                <h1>
+                    KELANA NUSANTARA 
+                    <span>INDONESIA</span>
+                </h1>
+
+                <p class="hero-description">
+                    Jelajahi beragam destinasi unggulan Indonesia bersama Kelana Nusantara. Kami menghadirkan pilihan paket wisata dengan informasi perjalanan yang lengkap untuk membantu Anda merencanakan liburan yang nyaman, terarah, dan berkesan.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#paket" class="btn-primary">
+                        Jelajahi Paket
+                    </a>
+
+                    <a href="#tentang" class="btn-secondary">
+                        Tentang Kami
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             3. PENCARIAN WISATA
+        ========================== -->
+
+        <section class="search-section">
+
+            <div class="search-box">
+
+                <div class="search-item">
+
+                    <label for="search-destination">
+                        Destinasi Wisata
+                    </label>
+
+                    <select id="search-destination">
+                        <option value="">Semua Destinasi</option>
+                        <option value="Bali">Bali</option>
+                        <option value="Bromo">Bromo</option>
+                        <option value="Raja Ampat">Raja Ampat</option>
+                        <option value="Yogyakarta">Yogyakarta</option>
+                    </select>
+
+                </div>
+
+                <div class="search-item">
+
+                    <label for="search-date">
+                        Tanggal Perjalanan
+                    </label>
+
+                    <input type="date" id="search-date">
+
+                </div>
+
+                <div class="search-item">
+
+                    <label for="search-travelers">
+                        Jumlah Peserta
+                    </label>
+
+                    <select id="search-travelers">
+
+                        <option value="1">1 Orang</option>
+                        <option value="2" selected>2 Orang</option>
+                        <option value="3">3 Orang</option>
+                        <option value="4">4 Orang</option>
+                        <option value="5">5 Orang</option>
+
+                    </select>
+
+                </div>
+
+                <button type="button" id="search-button" class="btn-primary">
+                    Cari Wisata
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             4. PAKET WISATA
+        ========================== -->
+
+        <section id="paket" class="package-section section">
+
+            <div class="section-heading">
+
+                <p class="section-label">
+                    DESTINASI PILIHAN
+                </p>
+
+                <h2>Popular Packages</h2>
+
+                <p>
+                    Temukan paket perjalanan terbaik untuk liburanmu.
+                </p>
+
+            </div>
+
+            <!-- PAKET DIMUAT MELALUI AJAX -->
+
+            <div id="package-container" class="package-container">
+
+                <p id="loading-message">
+                    Memuat paket wisata...
+                </p>
+
+            </div>
+
+            <p id="package-message" class="message"></p>
+
+        </section>
+
+
+        <!-- =========================
+             5. WHY CHOOSE US
+        ========================== -->
+
+        <section id="keunggulan" class="why-section">
+
+            <div class="why-content">
+
+                <p class="section-label">
+                    KEUNGGULAN KAMI
+                </p>
+
+                <h2>
+                    Mengapa Memilih
+                    Kelana Nusantara?
+                </h2>
+
+                <p>
+                    Kelana Nusantara hadir sebagai solusi perjalanan wisata yang membantu Anda menjelajahi keindahan Indonesia dengan lebih mudah dan terencana. Kami menyediakan informasi destinasi, pilihan paket wisata, fasilitas, harga, serta jadwal perjalanan secara terstruktur untuk mendukung pengalaman liburan yang nyaman dan berkesan.
+                </p>
+
+                <a href="#tentang" class="btn-primary">
+                    Pelajari Lebih Lanjut
+                </a>
+
+            </div>
+
+            <div class="feature-container">
+
+                <article class="feature-card">
+                    <div class="feature-icon">✈</div>
+                    <h3>4 Terbaik</h3>
+                    <p>Pilihan Paket Wisata</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">🏝</div>
+                    <h3>4 Terpopuler</h3>
+                    <p>Destinasi Wisata</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">🛡</div>
+                    <h3>100%</h3>
+                    <p>Informasi Transparan</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">🎧</div>
+                    <h3>24/7</h3>
+                    <p>Layanan Informasi</p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             6. TENTANG KAMI
+        ========================== -->
+
+        <section id="tentang" class="about-section section">
+
+            <div class="about-image">
+
+                <img
+                    src="assets/laut.jpg"
+                    alt="Pemandangan destinasi wisata Indonesia"
+                >
+
+            </div>
+
+            <div class="about-content">
+
+                <p class="section-label">
+                    TENTANG KAMI
+                </p>
+
+                <h2>
+                    Mengenal Kelana Nusantara
+                </h2>
+
+                <p>
+                    Kelana Nusantara merupakan website informasi
+                    dan pemesanan paket wisata yang menghadirkan
+                    berbagai pilihan destinasi menarik di Indonesia.
+
+                    Website ini dirancang untuk membantu pengunjung
+                    memperoleh informasi perjalanan, mulai dari
+                    pilihan destinasi, harga, fasilitas, hingga
+                    jadwal perjalanan.
+                </p>
+
+                <div class="about-list">
+
+                    <p>✓ Pilihan destinasi wisata menarik</p>
+
+                    <p>✓ Informasi harga dan fasilitas</p>
+
+                    <p>✓ Jadwal perjalanan yang terencana</p>
+
+                    <p>✓ Kemudahan melakukan pemesanan</p>
+
+                </div>
+
+                <a href="#paket" class="btn-primary">
+                    Temukan Destinasi
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             7. JADWAL PERJALANAN
+        ========================== -->
+
+        <section id="jadwal" class="schedule-section section">
+
+            <div class="section-heading">
+
+                <p class="section-label">
+                    RENCANA PERJALANAN
+                </p>
+
+                <h2>Schedule</h2>
+
+                <p>
+                    Lihat gambaran perjalanan dari setiap paket wisata.
+                </p>
+
+            </div>
+
+            <!-- JADWAL DIMUAT DARI DATA JSON -->
+
+            <div id="schedule-container" class="schedule-container">
+
+                <p>Memuat jadwal perjalanan...</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             8. FORM PEMESANAN
+        ========================== -->
+
+        <section id="pemesanan" class="booking-section section">
+
+            <div class="section-heading">
+
+                <p class="section-label">
+                    BOOKING YOUR TRIP
+                </p>
+
+                <h2>Formulir Pemesanan</h2>
+
+                <p>
+                    Lengkapi informasi berikut untuk melakukan
+                    pemesanan paket wisata.
+                </p>
+
+            </div>
+
+            <form id="booking-form" class="booking-form">
+
+                <div class="form-group">
+
+                    <label for="nama">
+                        Nama Lengkap *
+                    </label>
+
+                    <input
+                        type="text"
+                        id="nama"
+                        placeholder="Masukkan nama lengkap"
+                        required
+                        minlength="3"
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="email">
+                        Alamat Email *
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="contoh@email.com"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="telepon">
+                        Nomor Telepon *
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="telepon"
+                        placeholder="08xxxxxxxxxx"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="paket-wisata">
+                        Pilihan Paket Wisata *
+                    </label>
+
+                    <select id="paket-wisata" required>
+
+                        <option value="">
+                            Pilih paket wisata
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="tanggal">
+                        Tanggal Keberangkatan *
+                    </label>
+
+                    <input
+                        type="date"
+                        id="tanggal"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="jumlah">
+                        Jumlah Peserta *
+                    </label>
+
+                    <input
+                        type="number"
+                        id="jumlah"
+                        min="1"
+                        max="20"
+                        placeholder="Masukkan jumlah peserta"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="catatan">
+                        Catatan Tambahan
+                    </label>
+
+                    <textarea
+                        id="catatan"
+                        rows="4"
+                        placeholder="Tuliskan permintaan tambahan..."
+                    ></textarea>
+
+                </div>
+
+
+                <button type="submit" class="btn-primary">
+                    Kirim Pemesanan
+                </button>
+
+            </form>
+
+
+            <!-- NOTIFIKASI -->
+
+            <div id="notification" class="notification"
+                role="status" aria-live="polite">
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             9. DAFTAR PEMESANAN
+        ========================== -->
+
+        <section id="daftar-pesanan" class="order-section section">
+
+            <div class="section-heading">
+
+                <p class="section-label">
+                    DATA PEMESANAN
+                </p>
+
+                <h2>Daftar Pesanan</h2>
+
+                <p>
+                    Lihat dan kelola data pemesanan paket wisata.
+                </p>
+
+            </div>
+
+            <div id="order-container">
+
+                <p>Belum ada data pemesanan.</p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         10. FOOTER
+    ========================== -->
+
+    <footer class="footer" id="kontak">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+
+                <h2>
+                    Kelana <span>Nusantara.</span>
+                </h2>
+
+                <p>
+                    Temukan keindahan Indonesia dan ciptakan
+                    pengalaman perjalanan yang tak terlupakan.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Navigasi</h3>
+
+                <a href="#beranda">Beranda</a>
+                <a href="#paket">Paket Wisata</a>
+                <a href="#tentang">Tentang Kami</a>
+                <a href="#pemesanan">Pemesanan</a>
+
+            </div>
+
+
+            <div class="footer-contact">
+
+                <h3>Informasi</h3>
+
+                <p>Website Pemesanan Paket Wisata</p>
+                <p>Indonesia</p>
+                <p>Kelana Nusantara</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 Kelana Nusantara.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,123 @@
+
+[
+    {
+        "id": 1,
+        "nama": "Bali Paradise",
+        "lokasi": "Bali, Indonesia",
+        "harga": 1500000,
+        "durasi": "3 Hari 2 Malam",
+        "gambar": "assets/penida.jpg",
+        "deskripsi": "Nikmati keindahan pantai, budaya, dan pemandangan alam Pulau Bali.",
+        "fasilitas": [
+            "Hotel 2 malam",
+            "Transportasi wisata",
+            "Tiket masuk destinasi",
+            "Makan 3 kali",
+            "Tour guide"
+        ],
+        "jadwal": [
+            {
+                "hari": "Hari 1",
+                "kegiatan": "Penjemputan, mengunjungi Pantai Kuta, dan check-in hotel."
+            },
+            {
+                "hari": "Hari 2",
+                "kegiatan": "Mengunjungi Tanah Lot, Bedugul, dan menikmati wisata budaya Bali."
+            },
+            {
+                "hari": "Hari 3",
+                "kegiatan": "Sarapan, berbelanja oleh-oleh, dan perjalanan pulang."
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "nama": "Bromo Adventure",
+        "lokasi": "Malang, Jawa Timur",
+        "harga": 1200000,
+        "durasi": "2 Hari 1 Malam",
+        "gambar": "assets/bromots.jpg",
+        "deskripsi": "Rasakan pengalaman petualangan dan menikmati keindahan matahari terbit di Gunung Bromo.",
+        "fasilitas": [
+            "Penginapan 1 malam",
+            "Transportasi wisata",
+            "Jeep wisata",
+            "Tiket masuk kawasan",
+            "Pemandu wisata"
+        ],
+        "jadwal": [
+            {
+                "hari": "Hari 1",
+                "kegiatan": "Penjemputan di Malang, perjalanan menuju kawasan Bromo, dan check-in penginapan."
+            },
+            {
+                "hari": "Hari 2",
+                "kegiatan": "Menikmati matahari terbit, mengunjungi kawah Bromo, dan perjalanan pulang."
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "nama": "Raja Ampat Escape",
+        "lokasi": "Raja Ampat, Papua Barat Daya",
+        "harga": 3500000,
+        "durasi": "4 Hari 3 Malam",
+        "gambar": "assets/rajaampat.jpg",
+        "deskripsi": "Jelajahi keindahan laut, pulau-pulau tropis, dan panorama bawah laut Raja Ampat.",
+        "fasilitas": [
+            "Penginapan 3 malam",
+            "Transportasi laut",
+            "Perahu wisata",
+            "Peralatan snorkeling",
+            "Pemandu wisata"
+        ],
+        "jadwal": [
+            {
+                "hari": "Hari 1",
+                "kegiatan": "Kedatangan di Sorong dan perjalanan menuju penginapan di Raja Ampat."
+            },
+            {
+                "hari": "Hari 2",
+                "kegiatan": "Wisata laut, snorkeling, dan menikmati keindahan Pulau Friwen."
+            },
+            {
+                "hari": "Hari 3",
+                "kegiatan": "Mengunjungi Piaynemo dan menikmati panorama kepulauan."
+            },
+            {
+                "hari": "Hari 4",
+                "kegiatan": "Sarapan, persiapan kepulangan, dan perjalanan kembali ke Sorong."
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "nama": "Jogja Heritage",
+        "lokasi": "Yogyakarta, Indonesia",
+        "harga": 1350000,
+        "durasi": "3 Hari 2 Malam",
+        "gambar": "assets/borobudur.jpg",
+        "deskripsi": "Jelajahi wisata sejarah, budaya, dan keindahan alam khas Yogyakarta.",
+        "fasilitas": [
+            "Hotel 2 malam",
+            "Transportasi wisata",
+            "Tiket masuk wisata",
+            "Makan 3 kali",
+            "Pemandu wisata"
+        ],
+        "jadwal": [
+            {
+                "hari": "Hari 1",
+                "kegiatan": "Penjemputan, mengunjungi Keraton Yogyakarta, dan Malioboro."
+            },
+            {
+                "hari": "Hari 2",
+                "kegiatan": "Mengunjungi Candi Borobudur dan menikmati wisata budaya."
+            },
+            {
+                "hari": "Hari 3",
+                "kegiatan": "Mengunjungi pusat oleh-oleh dan perjalanan pulang."
+            }
+        ]
+    }
+]

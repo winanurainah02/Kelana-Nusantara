@@ -1,0 +1,569 @@
+/* KELANA NUSANTARA - Forest Green & Cream */
+
+/* 1. RESET */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 95px; }
+body { font-family: 'Poppins', sans-serif; background: #F5F3E9; color: #263D30; line-height: 1.7; }
+a { color: inherit; text-decoration: none; }
+button, input, select, textarea { font-family: inherit; }
+button { cursor: pointer; }
+img { display: block; max-width: 100%; }
+
+/* 2. NAVBAR - DESKTOP */
+.header { position: sticky; top: 0; z-index: 1000; width: 100%; background: #fff; box-shadow: 0 3px 18px rgba(38,61,48,.07); }
+.navbar { max-width: 1250px; min-height: 82px; margin: auto; padding: 15px 30px; display: flex; flex-direction: row; align-items: center; justify-content: space-between; gap: 20px; }
+.logo { color: #315C46; font-size: 24px; font-weight: 800; white-space: nowrap; }
+.logo span { color: #75977B; }
+.nav-menu { display: flex; flex-direction: row; align-items: center; justify-content: center; gap: 18px; list-style: none; }
+.nav-menu li { width: auto; }
+.nav-menu a { display: flex; align-items: center; gap: 6px; width: auto; padding: 10px 4px; color: #43594A; font-size: 13px; font-weight: 500; white-space: nowrap; transition: .3s; }
+.nav-menu a span { font-size: 16px; }
+.nav-menu a:hover { color: #75977B; }
+.nav-button { display: inline-block; padding: 11px 23px; border-radius: 30px; background: #315C46; color: #fff; font-size: 13px; font-weight: 600; white-space: nowrap; transition: .3s; }
+.nav-button:hover { background: #75977B; }
+
+/* 3. BUTTONS */
+.btn-primary, .btn-secondary { display: inline-block; padding: 13px 25px; border: 1px solid #315C46; border-radius: 8px; font-size: 13px; font-weight: 600; transition: .3s; }
+.btn-primary { background: #315C46; color: #fff; }
+.btn-primary:hover { background: #75977B; border-color: #75977B; transform: translateY(-2px); }
+.btn-secondary { background: transparent; color: #315C46; }
+.btn-secondary:hover { background: #315C46; color: #fff; }
+
+/* 4. HERO */
+
+/* 4. HERO */
+.hero {
+    min-height: 550px;
+    padding: 80px 9%;
+    display: flex;
+    align-items: center;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(27, 59, 42, 0.75),
+            rgba(27, 59, 42, 0.25)
+        ),
+        url("../assets/home.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-content { max-width: 670px; color: #fff; }
+.hero-label { margin-bottom: 17px; color: #D0E2CC; font-size: 12px; font-weight: 700; letter-spacing: 3px; }
+.hero h1 { margin-bottom: 20px; font-size: clamp(38px,5vw,62px); line-height: 1.2; font-weight: 800; }
+.hero h1 span { display: block; color: #C5DDBF; }
+.hero-description { max-width: 570px; margin-bottom: 30px; color: #F0F4ED; font-size: 14px; line-height: 1.9; }
+.hero-buttons { display: flex; flex-wrap: wrap; gap: 15px; }
+.hero .btn-primary { background: #fff; color: #315C46; border-color: #fff; }
+.hero .btn-primary:hover { background: #DDE9D9; }
+.hero .btn-secondary { color: #fff; border-color: #fff; }
+.hero .btn-secondary:hover { background: #fff; color: #315C46; }
+
+/* 5. SEARCH */
+.search-section { position: relative; z-index: 2; margin-top: -35px; padding: 0 7%; }
+.search-box { max-width: 1150px; margin: auto; padding: 22px 25px; display: grid; grid-template-columns: 1fr 1fr .8fr auto; align-items: end; gap: 20px; background: #fff; border-radius: 15px; box-shadow: 0 8px 30px rgba(38,61,48,.13); }
+.search-item label { display: block; margin-bottom: 8px; color: #315C46; font-size: 12px; font-weight: 700; }
+.search-item input, .search-item select { width: 100%; padding: 12px; border: 1px solid #E1E8DD; border-radius: 7px; outline: none; background: #F8F9F5; color: #43594A; font-size: 12px; }
+.search-item input:focus, .search-item select:focus { border-color: #75977B; }
+
+/* 6. GENERAL SECTIONS */
+.section { padding: 85px 8%; }
+.section-heading { margin-bottom: 40px; text-align: center; }
+.section-label { margin-bottom: 10px; color: #75977B; font-size: 12px; font-weight: 700; letter-spacing: 2px; }
+.section-heading h2 { margin-bottom: 10px; color: #315C46; font-size: 32px; font-weight: 700; }
+.section-heading > p:last-child { color: #718075; font-size: 13px; }
+
+/* 7. PACKAGE CARDS */
+.package-section { padding-top: 80px; background: #fff; }
+.package-container { max-width: 1200px; margin: auto; display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); align-items: stretch; gap: 22px; }
+.package-card { height: 100%; display: flex; flex-direction: column; overflow: hidden; border: 1px solid #E8EDE5; border-radius: 14px; background: #fff; box-shadow: 0 5px 18px rgba(38,61,48,.07); transition: .3s; }
+.package-card:hover { transform: translateY(-6px); box-shadow: 0 12px 25px rgba(38,61,48,.13); }
+.package-card img { width: 100%; height: 185px; object-fit: cover; }
+.package-info { flex: 1; padding: 18px; display: flex; flex-direction: column; }
+.package-info h3 { margin-bottom: 7px; color: #315C46; font-size: 17px; }
+.package-info p { margin-bottom: 8px; color: #718075; font-size: 12px; }
+.package-info .package-price { margin-top: 12px; color: #315C46 !important; font-size: 17px !important; font-weight: 700; }
+.package-info .btn-primary, .package-info .detail-button { width: 100%; margin-top: auto; padding: 10px; text-align: center; }
+.package-info .package-price + .btn-primary, .package-info .package-price + .detail-button { margin-top: 12px; }
+.message { margin-top: 20px; color: #718075; font-size: 13px; text-align: center; }
+
+
+/* 8. WHY CHOOSE US */
+.why-section {
+    padding: 75px 8%;
+    display: grid;
+    grid-template-columns: .9fr 1.5fr;
+    align-items: center;
+    gap: 50px;
+
+    background:
+        linear-gradient(
+            rgba(27, 59, 42, 0.65),
+            rgba(27, 59, 42, 0.65)
+        ),
+        url("../assets/kelapa.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* WARNA TULISAN KEUNGGULAN */
+.why-content h2,
+.why-content > p:not(.section-label) {
+    color: #FFFFFF;
+}
+
+.why-content .section-label {
+    color: #D5E8CF;
+}
+
+.why-content h2 { margin-bottom: 18px; color: #315C46; font-size: 32px; line-height: 1.35; }
+.why-content > p:not(.section-label) { margin-bottom: 22px; color: #718075; font-size: 13px; line-height: 1.9; }
+.feature-container { display: grid; grid-template-columns: repeat(4,1fr); gap: 13px; }
+.feature-card { padding: 25px 10px; border-radius: 13px; background: #fff; text-align: center; box-shadow: 0 5px 15px rgba(38,61,48,.06); transition: .3s; }
+.feature-card:hover { transform: translateY(-5px); }
+.feature-icon { display: block; margin-bottom: 10px; font-size: 27px; }
+.feature-card h3 { margin-bottom: 5px; color: #315C46; font-size: 21px; }
+.feature-card p { color: #718075; font-size: 11px; }
+
+/* 9. ABOUT */
+.about-section { padding: 90px 8%; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 65px; background: #F5F3E9; }
+.about-image img { width: 100%; height: 430px; border-radius: 18px; object-fit: cover; box-shadow: 0 10px 25px rgba(38,61,48,.12); }
+.about-content h2 { margin-bottom: 18px; color: #315C46; font-size: 34px; line-height: 1.4; }
+.about-content > p:not(.section-label) { margin-bottom: 22px; color: #718075; font-size: 13px; line-height: 1.9; }
+.about-list { margin-bottom: 25px; }
+.about-list p { margin-bottom: 10px; color: #43594A; font-size: 13px; }
+
+/* 10. SCHEDULE */
+
+/* 10. SCHEDULE */
+.schedule-section {
+    background:
+        linear-gradient(rgba(255, 255, 255, 0.78), rgba(255, 255, 255, 0.78)),
+        url("../assets/pemandangan.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.schedule-container {
+    max-width: 900px;
+    margin: auto;
+}
+
+.schedule-card {
+    background: rgba(247, 248, 243, 0.95);
+}
+
+.schedule-card { margin-bottom: 15px; padding: 20px 24px; border-left: 4px solid #75977B; border-radius: 10px; background: #F7F8F3; }
+.schedule-card h3 { margin-bottom: 10px; color: #315C46; font-size: 17px; }
+.schedule-card p { margin-bottom: 5px; color: #718075; font-size: 13px; }
+
+/* 11. BOOKING FORM */
+
+/* 11. BOOKING FORM */
+.booking-section {
+    background:
+        linear-gradient(
+            rgba(27, 59, 42, 0.40),
+            rgba(27, 59, 42, 0.40)
+        ),
+        url("../assets/perahu.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.booking-form { max-width: 720px; margin: auto; padding: 35px; border-radius: 17px; background: #fff; box-shadow: 0 8px 25px rgba(38,61,48,.07); }
+.form-group { margin-bottom: 20px; }
+.form-group label { display: block; margin-bottom: 8px; color: #315C46; font-size: 13px; font-weight: 600; }
+.form-group input, .form-group select, .form-group textarea { width: 100%; padding: 13px 14px; border: 1px solid #DCE5D9; border-radius: 8px; outline: none; background: #FAFBF8; color: #43594A; font-size: 13px; }
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: #75977B; box-shadow: 0 0 0 3px rgba(117,151,123,.12); }
+.booking-form > .btn-primary { width: 100%; }
+
+/* 12. NOTIFICATION */
+.notification { max-width: 720px; margin: 20px auto 0; padding: 15px; display: none; border-radius: 8px; font-size: 13px; }
+.notification.success { display: block; background: #DDEFE0; color: #245A35; }
+.notification.error { display: block; background: #FBE3E3; color: #A52A2A; }
+
+
+
+/* 13. ORDER TABLE */
+
+/* BACKGROUND DAFTAR PESANAN */
+.order-section {
+    background: #F5F3E9;
+}
+
+
+
+#order-container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+    overflow-x: auto;
+    background: #ffffff;
+    border-radius: 12px;
+}
+
+#order-container { max-width: 1100px; margin: auto; overflow-x: auto; }
+.order-table { width: 100%; min-width: 700px; border-collapse: collapse; }
+.order-table th, .order-table td { padding: 14px; border-bottom: 1px solid #E7ECE4; text-align: left; font-size: 12px; }
+.order-table th { background: #315C46; color: #fff; }
+.delete-button { padding: 8px 13px; border: none; border-radius: 6px; background: #B94C4C; color: #fff; }
+.delete-button:hover { background: #963737; }
+
+/* 14. DETAIL MODAL */
+.detail-overlay { display: none; position: fixed; inset: 0; z-index: 2000; padding: 20px; overflow-y: auto; background: rgba(20,40,28,.65); }
+.detail-modal { position: relative; max-width: 550px; margin: 35px auto; padding: 28px; border-radius: 16px; background: #fff; box-shadow: 0 15px 40px rgba(0,0,0,.2); }
+.detail-modal > img { width: 100%; height: 230px; margin-bottom: 18px; border-radius: 12px; object-fit: cover; }
+.detail-modal h2 { margin-bottom: 10px; color: #315C46; font-size: 24px; }
+.detail-modal h3 { margin-top: 18px; margin-bottom: 8px; color: #315C46; font-size: 16px; }
+.detail-modal p, .detail-modal li { margin-bottom: 8px; color: #718075; font-size: 13px; }
+.detail-modal ul { padding-left: 22px; }
+.detail-modal .package-price { color: #315C46; font-size: 20px; font-weight: 700; }
+.detail-modal .pilih-paket { width: 100%; margin-top: 15px; }
+.close-detail { position: absolute; top: 12px; right: 15px; z-index: 2; width: 35px; height: 35px; border: none; border-radius: 50%; background: #315C46; color: #fff; font-size: 24px; }
+
+/* 15. FOOTER */
+
+/* 15. FOOTER */
+.footer {
+    padding: 55px 8% 20px;
+
+    background:
+        linear-gradient(
+            rgba(27, 59, 42, 0.88),
+            rgba(27, 59, 42, 0.88)
+        ),
+        url("../assets/penyu.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: #fff;
+}
+
+.footer-content { max-width: 1200px; margin: auto; display: grid; grid-template-columns: 2fr 1fr 1.2fr; gap: 50px; }
+.footer-brand h2 { margin-bottom: 12px; color: #fff; font-size: 24px; }
+.footer-brand h2 span { color: #A9C4A6; }
+.footer-brand p, .footer-contact p { color: #D5DFD5; font-size: 12px; line-height: 1.9; }
+.footer-links, .footer-contact { display: flex; flex-direction: column; gap: 10px; }
+.footer-links h3, .footer-contact h3 { margin-bottom: 8px; color: #C5DDBF; font-size: 16px; }
+.footer-links a { color: #D5DFD5; font-size: 12px; transition: .3s; }
+.footer-links a:hover { color: #A9C4A6; }
+.footer-bottom { margin-top: 40px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,.15); text-align: center; }
+.footer-bottom p { color: #C5D0C5; font-size: 11px; }
+
+/* 16. TABLET */
+@media (max-width: 1000px) and (min-width: 769px) {
+    .navbar { padding: 15px 18px; gap: 10px; }
+    .logo { font-size: 20px; }
+    .nav-menu { gap: 10px; }
+    .nav-menu a { font-size: 11px; }
+    .nav-button { padding: 10px 14px; font-size: 11px; }
+    .package-container { grid-template-columns: repeat(2,1fr); }
+    .why-section { grid-template-columns: 1fr; }
+    .about-section { gap: 35px; }
+}
+
+/* 17. SMARTPHONE - BOTTOM NAVIGATION */
+@media (max-width: 768px) {
+    html { scroll-padding-top: 75px; }
+    body { padding-bottom: 82px; }
+
+    .header { position: sticky; top: 0; z-index: 1000; }
+    .header .navbar {
+        min-height: 65px;
+        padding: 12px 18px;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+    }
+    .navbar .logo { font-size: 22px; }
+
+    .header .nav-menu {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        width: 100%;
+        margin: 0;
+        padding: 9px 5px max(9px, env(safe-area-inset-bottom));
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        gap: 0;
+        list-style: none;
+        background: #fff;
+        box-shadow: 0 -4px 18px rgba(38,61,48,.10);
+        z-index: 2000;
+    }
+    .header .nav-menu li { display: block; flex: 1; width: auto; min-width: 0; }
+
+    /* Sembunyikan Keunggulan dan Tentang Kami di navigasi bawah */
+    .header .nav-menu li:nth-child(3),
+    .header .nav-menu li:nth-child(4) { display: none; }
+
+    .header .nav-menu a {
+        width: 100%;
+        min-height: 48px;
+        padding: 5px 2px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 3px;
+        border-radius: 10px;
+        color: #718075;
+        font-size: 10px;
+        line-height: 1.2;
+        white-space: normal;
+        text-align: center;
+    }
+    .header .nav-menu a span { display: block; font-size: 19px; line-height: 1.2; }
+    .header .nav-menu a:hover, .header .nav-menu a:focus { color: #315C46; background: #E9EEE5; }
+    .nav-button { display: none; }
+
+    .hero { min-height: 480px; padding: 55px 7%; }
+    .hero h1 { font-size: 38px; }
+    .hero-description { font-size: 12px; }
+    .hero-buttons { gap: 10px; }
+    .btn-primary, .btn-secondary { padding: 11px 17px; font-size: 11px; }
+
+    .search-section { padding: 0 5%; margin-top: -20px; }
+    .search-box { grid-template-columns: 1fr; padding: 20px; }
+    .section { padding: 60px 6%; }
+    .section-heading h2 { font-size: 25px; }
+    .package-container { grid-template-columns: 1fr; }
+    .package-card img { height: 210px; }
+
+    .why-section { padding: 55px 6%; grid-template-columns: 1fr; }
+    .why-content h2 { font-size: 27px; }
+    .feature-container { grid-template-columns: repeat(2,1fr); }
+
+    .about-section { padding: 60px 6%; grid-template-columns: 1fr; gap: 30px; }
+    .about-image img { height: 300px; }
+    .about-content h2 { font-size: 27px; }
+
+    .booking-form { padding: 22px; }
+    .footer-content { grid-template-columns: 1fr; gap: 30px; }
+
+    .detail-modal { padding: 20px; margin: 15px auto; }
+    .detail-modal > img { height: 180px; }
+}
+
+/* 18. SMALL SMARTPHONE */
+@media (max-width: 380px) {
+    .navbar .logo { font-size: 19px; }
+    .header .nav-menu a { font-size: 9px; }
+    .header .nav-menu a span { font-size: 17px; }
+    .hero h1 { font-size: 32px; }
+    .feature-card { padding: 20px 8px; }
+}
+
+/* NOTIFIKASI NAVBAR */
+.notification-wrapper {
+    position: relative;
+}
+
+.notification-button {
+    position: relative;
+    border: none;
+    background: transparent;
+    color: #315C46;
+    font-size: 23px;
+    padding: 8px;
+    cursor: pointer;
+}
+
+#notification-badge {
+    position: absolute;
+    top: 0;
+    right: 0;
+    min-width: 18px;
+    height: 18px;
+    padding: 2px 5px;
+    border-radius: 50%;
+    background: #C94B4B;
+    color: white;
+    font-size: 10px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.notification-panel {
+    display: none;
+    position: absolute;
+    top: 45px;
+    right: 0;
+    z-index: 3000;
+    width: 260px;
+    padding: 18px;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 8px 25px rgba(0,0,0,.15);
+}
+
+.notification-panel h3 {
+    margin-bottom: 15px;
+    color: #315C46;
+    font-size: 15px;
+}
+
+.notification-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px 0;
+    border-top: 1px solid #E8EDE5;
+    color: #43594A;
+    font-size: 12px;
+}
+
+#count-booked {
+    color: #315C46;
+}
+
+#count-cancelled {
+    color: #C94B4B;
+}
+
+/* Posisi ikon di smartphone */
+@media (max-width: 768px) {
+    .notification-wrapper {
+        position: absolute;
+        right: 18px;
+        top: 12px;
+    }
+
+    .notification-panel {
+        position: fixed;
+        top: 70px;
+        right: 12px;
+        width: min(260px, calc(100vw - 24px));
+    }
+}
+
+/* PERBAIKAN NOTIFIKASI */
+.notification-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.notification-button {
+    position: relative;
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    background-color: #f5f3ed;
+    cursor: pointer;
+    font-size: 19px;
+}
+
+#notification-badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: #d9534f;
+    color: white;
+    border-radius: 50%;
+    min-width: 18px;
+    height: 18px;
+    font-size: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.notification-panel {
+    display: none;
+    position: absolute;
+    top: 50px;
+    right: 0;
+    width: 260px;
+    padding: 18px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    z-index: 9999;
+    color: #294b3c;
+}
+
+.notification-panel h3 {
+    font-size: 17px;
+    margin: 0 0 15px;
+}
+
+.notification-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px solid #eeeeee;
+    font-size: 14px;
+}
+
+/* MENCEGAH HALAMAN MELEBAR */
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    max-width: 100%;
+    margin: 0;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* JUDUL FORMULIR WARNA PUTIH */
+.booking-section .section-heading h2 {
+    color: #FFFFFF;
+}
+
+.booking-section .section-heading p {
+    color: #FFFFFF;
+}
+
+.booking-section .section-heading .section-label {
+    color: #FFFFFF;
+}
+
+/* JUDUL DAFTAR PESANAN WARNA PUTIH */
+.order-section .section-heading h2,
+.order-section .section-heading p,
+.order-section .section-heading .section-label {
+    color: #315C46;
+}
+
+/* TULISAN KEUNGGULAN BERWARNA PUTIH */
+.why-content h2 {
+    color: #FFFFFF;
+}
+
+.why-content > p:not(.section-label) {
+    color: #FFFFFF;
+}
+
+.why-content .section-label {
+    color: #FFFFFF;
+}

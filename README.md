@@ -1,0 +1,118 @@
+# KELANA NUSANTARA
+EXPLORE THE BEAUTY OF INDONESIA 
+
+## 1. Identitas Mahasiswa
+
+- Nama: Wina Nurainah
+- NIM: 241091700242
+- Nomor Absen: 26
+- Mata Kuliah: Pemrograman Web 1
+- Nama Proyek: Kelana Nusantara
+- Tema: Nature Exploration
+
+## 2. Deskripsi Website
+
+Kelana Nusantara merupakan website pemesanan paket wisata yang menyediakan informasi destinasi wisata di Indonesia. Website ini dirancang untuk memudahkan pengguna melihat pilihan paket wisata, mengetahui informasi perjalanan, serta melakukan pemesanan secara online melalui formulir yang tersedia.
+
+## 3. Tujuan Website
+
+Tujuan pembuatan website Kelana Nusantara adalah menerapkan materi pemrograman web dalam bentuk website interaktif, responsif, dan mudah digunakan, serta memberikan kemudahan kepada pengguna dalam mencari informasi dan melakukan pemesanan paket wisata.
+
+## 4. Fitur Utama
+
+- Halaman Beranda       : Menampilkan informasi utama website.
+- Pencarian Paket Wisata: Membantu pengguna mencari paket wisata.
+- Daftar Paket Wisata   : Menampilkan pilihan paket beserta informasi dan detailnya.
+- Jadwal Perjalanan     : Menampilkan jadwal wisata.
+- Formulir Pemesanan    : Memungkinkan pengguna mengisi data pemesanan.
+- Validasi Formulir     : Memeriksa kelengkapan dan kesesuaian data.
+- Daftar Pesanan        : Menampilkan data pemesanan yang telah ditambahkan.
+- Hapus Pesanan         : Memungkinkan pengguna membatalkan atau menghapus pesanan.
+- Notifikasi            : Memberikan informasi mengenai proses pemesanan.
+- Responsive Design     : Menyesuaikan tampilan website pada desktop dan smartphone.
+
+## 5. Teknologi yang Digunakan
+
+    Teknologi                   Kegunaan 
+| HTML5         | Membuat struktur halaman website. |
+| CSS3          | Mengatur tampilan dan desain website. |
+| JavaScript    | Membuat fitur website menjadi interaktif. |
+| DOM           | Mengakses dan mengubah elemen halaman. |
+| jQuery        | Mempermudah pengelolaan elemen dan event. |
+| AJAX          | Mengambil data tanpa memuat ulang halaman. |
+| JSON          | Menyimpan data paket wisata. |
+| Local Storage | Menyimpan data pesanan pada browser. |
+
+## 6. Struktur Folder
+
+```text
+KELANA NUSANTARA/
+│
+├── assets/
+│   ├── borobudur.jpg
+│   ├── bromots.jpg
+│   ├── home.jpg
+│   ├── kelapa.png
+│   ├── laut.jpg
+│   ├── penida.jpg
+│   ├── perahu.jpg
+│   ├── pemandangan.jpg
+│   ├── penyu.png
+│   └── rajaampat.jpg
+│
+├── css/
+│   └── style.css
+│
+├── data/
+│   └── paket-wisata.json
+│
+├── js/
+│   └── script.js
+│
+├── index.html
+└── README.md
+```
+
+## 7. Cara Menjalankan Website
+
+1. Download atau clone repository Kelana Nusantara dari GitHub.
+2. Buka folder proyek menggunakan Visual Studio Code.
+3. Pastikan seluruh folder dan file pendukung tersedia.
+4. Jalankan file `index.html` menggunakan Live Server.
+5. Website dapat digunakan melalui browser.
+
+## 8. Screenshot Website
+
+### Halaman Beranda
+![Halaman Beranda](assets/screenshot/Beranda.png)
+
+### Halaman Paket Wisata
+![Paket Wisata](assets/screenshot/paket-wisata.png)
+
+### Halaman Keunggulan
+![Keunggulan](assets/screenshot/keunggulan.png)
+
+### Halaman Tentang
+![Tentang](assets/screenshot/about.png)
+
+### Jadwal Perjalanan
+![Jadwal Perjalanan](assets/screenshot/jadwal-perjalanan.png)
+
+### Formulir Pemesanan
+![Formulir Pemesanan](assets/screenshot/formulir-pemesanan.png)
+
+### Daftar Pesanan
+![Daftar Pesanan](assets/screenshot/daftar-pesanan.png)
+
+### Tampilan Smartphone
+![Tampilan Smartphone](assets/screenshot/Tampilan-smartphone.png)
+
+## 9. Link Website dan Video Tutorial
+
+- Repository GitHub: [Masukkan tautan repository GitHub]
+- Website Publik: file:///C:/Users/wina%20nurainah/programan%20web1/JELAJAH%20NUSANTARA/index.html
+- Video Tutorial: https://drive.google.com/file/d/1CUstEAxqWjQ0_dC2jA8pgdJgZzHdPs2D/view?usp=sharing
+
+## 10. Penutup
+
+Website Kelana Nusantara dibuat sebagai proyek Ujian Akhir Semester mata kuliah Pemrograman Web 1. Melalui proyek ini, mahasiswa menerapkan HTML, CSS, JavaScript, DOM, Event Handling, jQuery, dan AJAX dalam membangun website pemesanan paket wisata yang interaktif dan responsif.
