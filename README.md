@@ -94,8 +94,6 @@ KELANA NUSANTARA/
 4. Jalankan file `index.html` menggunakan Live Server.
 5. Website dapat digunakan melalui browser.
 
-## 8. Screenshot Website
-
 
 ## 8. Screenshot Website
 
