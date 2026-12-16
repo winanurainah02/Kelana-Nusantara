@@ -31,20 +31,24 @@ Tujuan pembuatan website Kelana Nusantara adalah menerapkan materi pemrograman w
 - Notifikasi            : Memberikan informasi mengenai proses pemesanan.
 - Responsive Design     : Menyesuaikan tampilan website pada desktop dan smartphone.
 
+
 ## 5. Teknologi yang Digunakan
 
-    Teknologi                   Kegunaan 
-| HTML5         | Membuat struktur halaman website. |
-| CSS3          | Mengatur tampilan dan desain website. |
-| JavaScript    | Membuat fitur website menjadi interaktif. |
-| DOM           | Mengakses dan mengubah elemen halaman. |
-| jQuery        | Mempermudah pengelolaan elemen dan event. |
-| AJAX          | Mengambil data tanpa memuat ulang halaman. |
-| JSON          | Menyimpan data paket wisata. |
-| Local Storage | Menyimpan data pesanan pada browser. |
+| Teknologi | Kegunaan |
+|---|---|
+| HTML5 | Membuat struktur dan kerangka halaman website. |
+| CSS3 | Mengatur tampilan, warna, tata letak, dan desain website. |
+| JavaScript | Membuat fitur website menjadi interaktif dan dinamis. |
+| DOM (Document Object Model) | Mengakses, memilih, dan mengubah elemen pada halaman website. |
+| jQuery | Mempermudah pengelolaan elemen HTML, event, dan manipulasi halaman. |
+| AJAX | Mengambil dan menampilkan data tanpa harus memuat ulang halaman website. |
+| JSON | Menyimpan dan menyediakan data paket wisata. |
+| Local Storage | Menyimpan data pemesanan sementara pada browser pengguna. |
+
 
 ## 6. Struktur Folder
 
+```
 KELANA NUSANTARA/
 │
 ├── assets/
@@ -92,29 +96,33 @@ KELANA NUSANTARA/
 
 ## 8. Screenshot Website
 
+
+## 8. Screenshot Website
+
 ### 1. Halaman Beranda
-![Beranda](assets/screenshot/Beranda.png)
+![Beranda](assets/screnshoot/Beranda.png)
 
 ### 2. Halaman Paket Wisata
-![Paket Wisata](assets/screenshot/paket-wisata.png)
+![Paket Wisata](assets/screnshoot/paket%20wisata.png)
 
 ### 3. Halaman Keunggulan
-![Keunggulan](assets/screenshot/keunggulan.png)
+![Keunggulan](assets/screnshoot/keunggulan.png)
 
 ### 4. Halaman Tentang Kami
-![Tentang Kami](assets/screenshot/about.png)
+![Tentang Kami](assets/screnshoot/about.png)
 
 ### 5. Halaman Jadwal Perjalanan
-![Jadwal Perjalanan](assets/screenshot/jadwal-perjalana.png)
+![Jadwal Perjalanan](assets/screnshoot/jadwal%20perjalanan.png)
 
 ### 6. Formulir Pemesanan
-![Formulir Pemesanan](assets/screenshot/formulir-pemesanan.png)
+![Formulir Pemesanan](assets/screnshoot/formulir%20pemesanan.png)
 
 ### 7. Daftar Pesanan
-![Daftar Pesanan](assets/screenshot/daftar-pesanan.png)
+![Daftar Pesanan](assets/screnshoot/daftar%20pesanan.png)
 
 ### 8. Tampilan Smartphone
-![Tampilan Smartphone](assets/screenshot/Tampilan-smartphone.png)
+![Tampilan Smartphone](assets/screnshoot/Tampilan%20smartphone.png)
+
 
 ## 9. Link Website dan Video Tutorial
 
