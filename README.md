@@ -127,7 +127,7 @@ KELANA NUSANTARA/
 ## 9. Link Website dan Video Tutorial
 
 - Repository GitHub: [Masukkan tautan repository GitHub]
-- Website Publik: file:///C:/Users/wina%20nurainah/programan%20web1/JELAJAH%20NUSANTARA/index.html
+- Website Publik:  https://winanurainah02.github.io/Kelana-Nusantara/
 - Video Tutorial: https://drive.google.com/file/d/1CUstEAxqWjQ0_dC2jA8pgdJgZzHdPs2D/view?usp=sharing
 
 ## 10. Penutup
